@@ -15,7 +15,7 @@
     buttons.forEach(function (btn) {
       btn.addEventListener('click', function () {
         var message = btn.getAttribute('data-message') || 'Olá, Diego! Conheci a Rangel Digital pelo site.';
-        var url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(message);
+        var url = 'https://wa.me/' + 21996481418 + '?text=' + encodeURIComponent(message);
         window.open(url, '_blank', 'noopener');
       });
     });
