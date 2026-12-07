@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var WHATSAPP_NUMBER = '556292889811'; // formato internacional, sem símbolos
+  var WHATSAPP_NUMBER = '5521996481418'; // formato internacional, sem símbolos
 
   /* ---------------------------------------------------------------------
      1. Botões de WhatsApp (todos os elementos com [data-whatsapp])
